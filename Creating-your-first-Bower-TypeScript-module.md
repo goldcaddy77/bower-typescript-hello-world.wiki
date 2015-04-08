@@ -1,20 +1,26 @@
-Setup: Creating github repo
-Create module and then:
-git clone git@github.com:goldcaddy77/bower-typescript-hello-world.git
+### Initial steps
+First, you'll need to set up your repo on Github.  Once that's done:
 
+### Step 1: Initialize your bower project
+_Good resource: http://bower.io/docs/creating-packages/_
 
-###Step 1: Create hello world test
-Good resource: http://bower.io/docs/creating-packages/
-bower init
-follow the bouncing ball
+First, we'll need to install bower:
 
-module/ folder - contains bower module
+     npm install -g bower
+
+Then, interactively create a `bower.json` configuration file:
+
+     bower init
+
+### Step 2: Create mini Hello World
+
+src/ folder - contains bower module
      main file -> main.js
 
-app/ folder - contains app consuming this
+examples/ folder - contains app consuming this
      index.html
 
-###Step 2: Make updates
+###Step 3: Make updates
 
 Make update to JS file in module, reload --> nothing
 
