@@ -20,8 +20,6 @@ src/ folder - contains bower module
 examples/ folder - contains app consuming this
      index.html
 
-###Step 3: Make updates
-
 Make update to JS file in module, reload --> nothing
 
 Make change, `bower update` --> nothing
@@ -71,7 +69,7 @@ bower register bower-typescript-hello-world git@github.com:goldcaddy77/bower-typ
 In a new folder, create two files
 
 bower.json
-
+```json
 {
   "name": "test",
   "description": "testing our component",
@@ -81,9 +79,10 @@ bower.json
     "bower-typescript-hello-world": "0.0.1"
   }
 }
+```
 
 index.html
-
+```html
 <html>
 <head>
   <script src="bower_components/bower-typescript-hello-world/dist/main.js"></script>
@@ -91,7 +90,7 @@ index.html
 <body>
 </body>
 </html>
-
+```
 
 
 run `open index.html`
@@ -126,6 +125,7 @@ git push origin master --tags
 
 Simple, this attaches to the global scope:
 
+```typescript
 module BowerTypeScript {
 
   export class HelloWorld {
@@ -137,7 +137,7 @@ module BowerTypeScript {
   }
 
 }
-
+```
 
 ### Step 10: Prompt before bumping the package version and tagging
 
